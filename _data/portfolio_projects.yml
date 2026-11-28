@@ -1,0 +1,76 @@
+featured:
+  - id: seerlink
+    title: Seerlink
+    context: Internal product in use at Seeryn · Next.js, TypeScript, SQLite
+    description: I co-built the tool we use at Seeryn to find local businesses, audit their websites, and prioritize leads for review. I worked on recovery after interrupted research and on keeping audit records current.
+    image: /assets/img/seerlink-demo.jpg
+    width: 1684
+    height: 764
+    alt: Open the full Seerlink screenshot showing a lead review and its website audit
+    caption: Seerlink’s review screen with sample data.
+    links:
+      - label: How Seerlink works
+        url: /seerlink/
+      - label: Hosted app (sign-in)
+        url: https://seerlink.seeryn.com/
+
+  - id: metric-dimension
+    title: Metric dimension of random geometric graphs
+    context: Graduate research · California State University, Chico
+    description: I study how to find small sets of landmarks whose distances distinguish every vertex in a graph. My work includes collision repair, pruning, and benchmarking how landmark count and runtime change with graph density.
+    image: /assets/img/projects/rgg-reverse-elimination.png
+    width: 2160
+    height: 864
+    alt: Open the full benchmark plot of landmark counts and runtime ratios for reverse elimination
+    caption: Reverse elimination benchmark on 500-vertex graphs, with medians and ranges across point clouds.
+    links:
+      - label: Collision repair benchmark
+        url: /metric-dimension/
+      - label: Research code and results
+        url: https://github.com/rctillquist20/random-geometric-graphs/tree/main/local%20RGG
+      - label: Targeted swap comparison
+        url: https://github.com/rctillquist20/random-geometric-graphs/blob/main/local%20RGG/outputs/targeted_swap_final_comparison.xlsx
+
+  - id: evalguard
+    title: EvalGuard
+    context: AI agent evaluation · Python, FastAPI, PostgreSQL, Redis/RQ
+    description: I built an evaluation harness that grades tool-using agents from the changes they make to a database and the sequence of tools they call. The deterministic demo verified the evaluation pipeline across 150 executions.
+    image: /assets/img/projects/evalguard-comparison.png
+    width: 1200
+    height: 835
+    alt: Open the full EvalGuard comparison report for two synthetic demo runs
+    caption: EvalGuard’s report comparing two prompt configurations with a deterministic test provider.
+    links:
+      - label: EvalGuard repository
+        url: https://github.com/adi0ri/EvalGuard
+      - label: Architecture and evidence
+        url: https://github.com/adi0ri/EvalGuard/blob/main/docs/PORTFOLIO_GUIDE.md
+
+additional:
+  - title: Adaptive Skip Lists
+    description: My master’s research prototype uses TensorFlow to learn node promotion probabilities from access patterns.
+    links:
+      - label: Skip list code
+        url: https://github.com/adi0ri/adaptive-skip-lists
+      - label: Research paper
+        url: https://github.com/adi0ri/adaptive-skip-lists/blob/main/paper/adaptive-skip-lists-with-machine-learning.pdf
+
+  - title: Chefspace
+    description: A recipe-sharing web app built with React and Firebase.
+    links:
+      - label: Open Chefspace
+        url: https://adi0ri.github.io/chefspace/
+      - label: Chefspace code
+        url: https://github.com/adi0ri/chefspace
+
+  - title: Shape Detection with CNNs and OpenCV
+    description: A coursework study comparing a convolutional network and contour-based classifier on the same held-out set of synthetic shapes.
+    links:
+      - label: Notebook and results
+        url: https://github.com/adi0ri/shape-detection-cnn-opencv
+
+  - title: Supermarket Checkout Simulation
+    description: A C++ coursework simulator for timed arrivals, priority queues, and multiple checkout registers.
+    links:
+      - label: Simulator code
+        url: https://github.com/adi0ri/supermarket_pqueues

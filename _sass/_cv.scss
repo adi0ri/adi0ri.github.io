@@ -2,6 +2,40 @@
  * CV shared styles
  *****************************/
 
+.cv-download {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 0.5rem 0 1rem;
+  padding: 0.5rem 1rem;
+  color: var(--global-text-color);
+  border: 1px solid currentColor;
+  border-radius: 0.4rem;
+  font-weight: 500;
+}
+
+.cv-download:hover,
+.cv-download:focus-visible {
+  color: var(--global-text-color);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.cv-download:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.cv a:not(.anchor) {
+  color: var(--global-text-color);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.cv .date-column .location {
+  white-space: normal;
+}
+
 div.container-link-button {
   margin-right: 0.5rem;
 }
