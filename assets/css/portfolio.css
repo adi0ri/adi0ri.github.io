@@ -332,7 +332,7 @@ h3 {
 
 .hero-portrait {
   position: relative;
-  align-self: stretch;
+  align-self: center;
   min-width: 0;
 }
 
@@ -751,6 +751,7 @@ h3 {
 
 @media (max-width: 850px) {
   .home-intro {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     gap: 2rem;
   }
 
