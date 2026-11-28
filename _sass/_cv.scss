@@ -36,6 +36,25 @@
   white-space: normal;
 }
 
+.cv .table-cv-map {
+  display: table;
+  table-layout: fixed;
+}
+
+.cv .table-cv-map td:first-child {
+  width: 5.25rem;
+}
+
+.cv .table-cv-map td.text {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 575px) {
+  body:has(.cv) #toc-sidebar {
+    display: none;
+  }
+}
+
 div.container-link-button {
   margin-right: 0.5rem;
 }
