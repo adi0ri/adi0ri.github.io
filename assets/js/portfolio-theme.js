@@ -1,34 +1,37 @@
-(() => {
-  const root = document.documentElement;
-  const key = "aditya-portfolio-theme";
+(function () {
+  "use strict";
+
+  var root = document.documentElement;
+  var key = "aditya-portfolio-theme";
 
   try {
-    if (localStorage.getItem(key) === "dark") root.dataset.theme = "dark";
-  } catch {
+    if (localStorage.getItem(key) === "dark") root.setAttribute("data-theme", "dark");
+  } catch (error) {
     // The site can still switch themes when browser storage is unavailable.
   }
 
-  document.addEventListener("DOMContentLoaded", () => {
-    const button = document.querySelector(".theme-control");
+  document.addEventListener("DOMContentLoaded", function () {
+    var button = document.querySelector(".theme-control");
     if (!button) return;
 
-    const updateLabel = () => {
-      const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
-      button.setAttribute("aria-label", `Switch to ${nextTheme} theme`);
-      button.title = `Switch to ${nextTheme} theme`;
-    };
+    function updateLabel() {
+      var nextTheme = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      var label = "Switch to " + nextTheme + " theme";
+      button.setAttribute("aria-label", label);
+      button.title = label;
+    }
 
     updateLabel();
     button.hidden = false;
-    button.addEventListener("click", () => {
-      const theme = root.dataset.theme === "dark" ? "light" : "dark";
-      root.dataset.theme = theme;
+    button.addEventListener("click", function () {
+      var theme = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", theme);
       updateLabel();
       try {
         localStorage.setItem(key, theme);
-      } catch {
+      } catch (error) {
         // The active page keeps its selected theme.
       }
     });
   });
-})();
+}());
