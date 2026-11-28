@@ -1,28 +1,34 @@
 ---
-layout: about
-title: about
+layout: portfolio
+title: Home
 permalink: /
-subtitle: 530-636-5980 | aadithya20081999@gmail.com
-
-profile:
-  align: right
-  image: prof_pic.JPG
-  image_circular: true # crops the image to make it circular
-  more_info: >
-    <p>  Located in Chico, California, USA</p>
-
-# news: true # includes a list of news items
-# selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+description: Aditya Ori, AI/ML engineer working on agent evaluation, software engineering, and graph algorithms.
 ---
+<section class="home-intro">
+  <div class="hero-copy">
+    <h1>Aditya Ori<span class="accent" aria-hidden="true">.</span></h1>
+    <p class="hero-role">AI/ML engineer and graph algorithms researcher</p>
+    <p class="lede">I build tools to evaluate AI agents, study how to distinguish vertices in large graphs, and co-build software for Seeryn.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="{{ '/projects/' | relative_url }}">View projects</a>
+      <a class="button button-secondary" href="{{ '/cv/' | relative_url }}">View CV</a>
+    </div>
+  </div>
+  <figure class="hero-portrait">
+    <img src="{{ '/assets/img/projects/aditya-portrait.webp' | relative_url }}" alt="Aditya Ori outdoors" width="900" height="954" fetchpriority="high">
+    <figcaption>Chico, California</figcaption>
+  </figure>
+</section>
 
-I’m an AI/ML engineer with an M.S. in Computer Science from California State University, Chico. My work includes evaluating tool-using AI agents and researching landmark selection in random geometric graphs.
+<section class="home-selected" aria-labelledby="selected-work">
+  <header class="section-header">
+    <h2 id="selected-work">Selected work</h2>
+    <a class="text-link" href="{{ '/projects/' | relative_url }}">All projects</a>
+  </header>
+  {% include portfolio-featured.liquid heading=3 lazy=true %}
+</section>
 
-## Featured work
-
-- [EvalGuard](https://github.com/adi0ri/EvalGuard) runs reproducible tests for tool-using AI agents and exposes the evidence behind each grade.
-- [Metric dimension of random geometric graphs](/metric-dimension/) covers my graduate research and the benchmark for my whole-graph repair.
-- [Seerlink](/seerlink/) is the internal tool I co-built for Seeryn to discover, audit, and review local business opportunities.
-- [Adaptive Skip Lists](https://github.com/adi0ri/adaptive-skip-lists) is my Master's research prototype for workload-aware node promotion.
-
-Outside work, I enjoy hiking, cooking, video games, and karaoke.
+<section class="home-about" aria-labelledby="about-aditya">
+  <h2 id="about-aditya">About</h2>
+  <p>I have an M.S. in Computer Science from California State University, Chico, where I work on metric dimension in random geometric graphs. Away from my desk, I enjoy hiking, cooking, video games, and karaoke.</p>
+</section>

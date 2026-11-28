@@ -1,0 +1,13 @@
+---
+layout: portfolio
+---
+<article class="article-page">
+  <header class="page-intro article-intro">
+    <a class="back-link" href="{{ '/projects/' | relative_url }}">All projects</a>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+  </header>
+  <div class="article-copy">
+    {{ content }}
+  </div>
+</article>

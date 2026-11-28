@@ -1,11 +1,14 @@
 ---
-layout: page
+layout: portfolio-article
 title: Seerlink
 description: An internal tool for finding and reviewing local business opportunities at Seeryn.
 permalink: /seerlink/
+area: projects
 ---
 
-I co-built Seerlink with my business partner at Seeryn. We wanted one place to find local businesses, see what their websites actually needed, and decide which opportunities deserved a closer look.
+I co-built Seerlink with my business partner at Seeryn. We use it to find local businesses, see what their websites need, and decide which opportunities deserve a closer look.
+
+[Open the hosted app (sign-in required)](https://seerlink.seeryn.com/)
 
 ## A sample review
 

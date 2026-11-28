@@ -1,13 +1,13 @@
 featured:
   - id: seerlink
     title: Seerlink
-    context: Internal product in use at Seeryn · Next.js, TypeScript, SQLite
+    context: In use at Seeryn · Next.js, TypeScript, SQLite
     description: I co-built the tool we use at Seeryn to find local businesses, audit their websites, and prioritize leads for review. I worked on recovery after interrupted research and on keeping audit records current.
     image: /assets/img/seerlink-demo.jpg
     width: 1684
     height: 764
-    alt: Open the full Seerlink screenshot showing a lead review and its website audit
-    caption: Seerlink’s review screen with sample data.
+    alt: Open the full Seerlink review screen, showing the website audit and lead score
+    caption: Review screen · Sample data
     links:
       - label: How Seerlink works
         url: /seerlink/
@@ -18,13 +18,13 @@ featured:
     title: Metric dimension of random geometric graphs
     context: Graduate research · California State University, Chico
     description: I study how to find small sets of landmarks whose distances distinguish every vertex in a graph. My work includes collision repair, pruning, and benchmarking how landmark count and runtime change with graph density.
-    image: /assets/img/projects/rgg-reverse-elimination.png
-    width: 2160
-    height: 864
-    alt: Open the full benchmark plot of landmark counts and runtime ratios for reverse elimination
-    caption: Reverse elimination benchmark on 500-vertex graphs, with medians and ranges across point clouds.
+    image: /assets/img/projects/landmark-graph.webp
+    width: 1508
+    height: 832
+    alt: Open the example random geometric graph with six landmark vertices shown in orange
+    caption: Example graph · Six landmarks in orange
     links:
-      - label: Collision repair benchmark
+      - label: Read the research
         url: /metric-dimension/
       - label: Research code and results
         url: https://github.com/rctillquist20/random-geometric-graphs/tree/main/local%20RGG
@@ -39,7 +39,7 @@ featured:
     width: 1200
     height: 835
     alt: Open the full EvalGuard comparison report for two synthetic demo runs
-    caption: EvalGuard’s report comparing two prompt configurations with a deterministic test provider.
+    caption: Deterministic demo report
     links:
       - label: EvalGuard repository
         url: https://github.com/adi0ri/EvalGuard

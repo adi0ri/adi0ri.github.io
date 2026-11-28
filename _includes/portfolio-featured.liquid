@@ -1,0 +1,22 @@
+<div class="featured-projects">
+  {% for project in site.data.portfolio_projects.featured %}
+    <article id="{{ project.id }}" class="project-feature{% if forloop.first %} project-feature-lead{% endif %}" aria-labelledby="{{ project.id }}-title">
+      <div class="project-information">
+        <h{{ include.heading }} id="{{ project.id }}-title">{{ project.title }}</h{{ include.heading }}>
+        <p class="project-context">{{ project.context }}</p>
+        <p class="project-description">{{ project.description }}</p>
+        <div class="project-links">
+          {% for link in project.links %}
+            <a class="text-link{% if forloop.first %} project-primary{% endif %}" href="{{ link.url | relative_url }}">{{ link.label }}</a>
+          {% endfor %}
+        </div>
+      </div>
+      <figure class="project-visual project-visual-{{ project.id }}">
+        <a href="{{ project.image | relative_url }}">
+          <img src="{{ project.image | relative_url }}" alt="{{ project.alt }}" width="{{ project.width }}" height="{{ project.height }}" decoding="async"{% if include.lazy or forloop.first == false %} loading="lazy"{% endif %}>
+        </a>
+        <figcaption>{{ project.caption }}</figcaption>
+      </figure>
+    </article>
+  {% endfor %}
+</div>

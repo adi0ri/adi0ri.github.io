@@ -1,0 +1,12 @@
+{%- assign record = include.record -%}
+{%- if record.startDate.size == 7 -%}
+  {{- record.startDate | append: '-01' | date: '%b %Y' -}}
+{%- else -%}
+  {{- record.startDate -}}
+{%- endif %} – {% if record.endDate == nil -%}
+  Present
+{%- elsif record.endDate.size == 7 -%}
+  {{- record.endDate | append: '-01' | date: '%b %Y' -}}
+{%- else -%}
+  {{- record.endDate -}}
+{%- endif -%}

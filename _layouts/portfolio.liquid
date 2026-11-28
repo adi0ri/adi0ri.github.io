@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.permalink != '/' %}{{ page.title | escape }} · {% endif %}Aditya Ori</title>
+    <meta name="description" content="{{ page.description | default: site.description | strip_html | normalize_whitespace | escape }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
+    <script src="{{ '/assets/js/portfolio-theme.js' | relative_url | bust_file_cache }}"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="site-width site-bar">
+        <a class="wordmark" href="{{ '/' | relative_url }}">Aditya Ori<span aria-hidden="true">.</span></a>
+        <nav aria-label="Main navigation" class="site-nav">
+          <a href="{{ '/projects/' | relative_url }}"{% if page.area == 'projects' %} aria-current="{% if page.permalink == '/projects/' %}page{% else %}location{% endif %}"{% endif %}>Projects</a>
+          <a href="{{ '/metric-dimension/' | relative_url }}"{% if page.area == 'research' %} aria-current="page"{% endif %}>Research</a>
+          <a href="{{ '/cv/' | relative_url }}"{% if page.area == 'cv' %} aria-current="page"{% endif %}>CV</a>
+        </nav>
+        <button class="theme-control" type="button" aria-label="Switch to dark theme" hidden>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+    <main id="main" class="site-width">
+      {{ content }}
+    </main>
+    <footer class="site-width site-footer">
+      <p>Aditya Ori · Chico, California</p>
+      <nav aria-label="Contact and profiles">
+        <a href="mailto:{{ site.email }}">Email</a>
+        <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+        <a href="https://www.linkedin.com/in/adityaori/">LinkedIn</a>
+      </nav>
+    </footer>
+  </body>
+</html>
